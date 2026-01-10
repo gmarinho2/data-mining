@@ -3,3 +3,5 @@ __pycache__
 .ipynb_checkpoints
 *.pyc
 .venv
+analise-de-credito/application_test.csv
+analise-de-credito/application_train.csv
